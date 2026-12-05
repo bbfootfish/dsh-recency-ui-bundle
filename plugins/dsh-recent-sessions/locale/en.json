@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "title": "Recent conversations",
+    "description": "Adds a Recent conversations panel to the left sidebar, listing all sessions across workspaces sorted by most recent activity, with relative time labels.",
+    "detail": "docs/DETAIL.md"
+  },
+  "panel": "Recent",
+  "title": "Recent conversations",
+  "subtitle": "All sessions, newest first",
+  "empty": "No sessions yet",
+  "time": {
+    "now": "now",
+    "minutes": "{n}m ago",
+    "hours": "{n}h ago",
+    "days": "{n}d ago"
+  },
+  "running": "running",
+  "loading": "Loading sessions…"
+}

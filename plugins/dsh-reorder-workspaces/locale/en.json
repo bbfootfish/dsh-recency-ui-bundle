@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "title": "Reorder workspaces",
+    "description": "Adds a button to the sidebar footer (directly above 远程控制) that reorders workspace groups by most recent activity, and runs once automatically on startup."
+  },
+  "button": "Reorder",
+  "running": "Reordering…",
+  "done": "Reordered {n} workspaces",
+  "partial": "Moved {done}/{total} before failing: {msg}",
+  "noop": "Already up to date",
+  "failed": "Reorder failed: {msg}",
+  "empty": "No workspaces to reorder"
+}

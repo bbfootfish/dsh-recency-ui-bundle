@@ -1,0 +1,3 @@
+- insert:
+    - id: reorder-workspaces
+      name: '@local/dsh-reorder-workspaces'
